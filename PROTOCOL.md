@@ -74,3 +74,23 @@ Reason: the author asked Claude to finish the classification with separate agent
 - refcheck.py runs only after the classes are settled. If OpenAlex cannot be reached, a Crossref-only run may be reported, labelled as preliminary, until the full run replaces it.
 
 This replaces "the author classifies the references by hand" in Amendment 1. No reference had been classified and the checker had not been run on refs.csv when this was committed.
+
+### Amendment 3, 24 December 2026: how differences were settled
+These rules were written after both sets of answers had been seen, so they are not pre-registered. Each one either applies an existing rule more evenly or works against the paper's argument.
+
+Policy scores (`data/policy_scores.csv`):
+- If one scorer found a document the other had missed, the document counts.
+- If both read the same text differently and both readings are reasonable, keep the reading that weakens the paper's argument: the higher score for AI, the lower score for plagiarism.
+- Needing a teacher's or supervisor's permission to use AI counts as approval of AI use, so V3 = 1 under Amendment 1. This now applies to every university that asks for it.
+- The Must-only index takes the highest score each question reaches in Must wording, even if Should wording scores higher.
+- HKU's V2 and V3 for plagiarism are not scored, because the Graduate School form needs a login. A faculty note describes that form, and the paper reports what it says.
+
+References (`data/reference_classes.csv`):
+- Agreed classes stand, even where a stricter reading is possible.
+- For the four differences, the C test is read strictly: same authors, year and journal.
+
+Breaches of the protocol:
+- Classifier 1 opened the retracted article by accident from a search result and saw its retraction notice. It says it did not use it.
+- An agent checking the facts of the case tested the article's DOIs in Crossref before the classes were settled. Neither classifier saw its results.
+
+refcheck.py had not been run on refs.csv when this was committed.

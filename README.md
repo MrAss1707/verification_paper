@@ -5,12 +5,14 @@ Protocol and reference checker for the paper *Principle Without Procedure: Who V
 | File | What it is |
 |---|---|
 | `PROTOCOL.md` | Scoring rules and reference-check steps, fixed before any scoring |
-| `refs.csv` | The 62 cited works to classify; `ground_truth` starts empty |
+| `refs.csv` | The 62 cited works; `ground_truth` holds the settled class |
+| `data/policy_scores.csv` | Both scorers' policy scores, the settled scores and the reasons |
+| `data/reference_classes.csv` | Both classifiers' answers, the settled classes and the evidence |
 | `refcheck.py` | Checks references against Crossref, DataCite and OpenAlex |
 | `test_refcheck.py` | 51 offline tests |
 | `trial.csv` | One real and one invented reference, for a trial run |
 
-The checker, its tests and the protocol text were written with Claude (Anthropic).
+The checker, its tests and the protocol text were written with Claude (Anthropic). Claude agents also produced the scores and classes; see Amendments 1 to 3.
 
 ## Run
 
