@@ -94,3 +94,10 @@ Breaches of the protocol:
 - An agent checking the facts of the case tested the article's DOIs in Crossref before the classes were settled. Neither classifier saw its results.
 
 refcheck.py had not been run on refs.csv when this was committed.
+
+### Amendment 4, 24 December 2026: changes after two reviews of the draft
+- A zero that rests on a document nobody could open is starred, because the closed document may hold a rule. `data/policy_scores.csv` names the document in `unopened_document`. Starred zeros count as 0 in the index, so those index values are minimums.
+- PolyU's thesis form GSB18 has the chief supervisor confirm the proper use of citation and referencing. This was scored under plagiarism. It is the nearest thing found to a second person checking references, and the paper now says so.
+- Correction: the first `results_crossref_strict.csv`, committed at 18:45, was made without the `--strict` option and was a copy of the default run. A reviewer found this. The file now holds the real strict run, which also flags reference 59.
+- The program was also run on this paper's own references that have a DOI (`self_check/`). This run was not planned in advance.
+

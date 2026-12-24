@@ -1,6 +1,6 @@
 # verification_paper
 
-Protocol and reference checker for the paper *Principle Without Procedure: Who Verifies AI Output in Hong Kong Universities?*
+Protocol and reference checker for the paper *Principle Without Procedure: Who Checks AI-Generated References in Hong Kong Universities?*
 
 | File | What it is |
 |---|---|
@@ -12,10 +12,11 @@ Protocol and reference checker for the paper *Principle Without Procedure: Who V
 | `test_refcheck.py` | 51 offline tests |
 | `run_crossref_only.py` | Runs the same rules with Crossref alone, when OpenAlex cannot be reached |
 | `results_crossref_default.csv`, `results_crossref_strict.csv` | Preliminary results of 24 December 2026, Crossref only |
+| `self_check/` | The same program run on the paper's own references |
 | `cache_crossref.json` | Crossref's answers for that run, so `--offline` repeats it |
 | `trial.csv` | One real and one invented reference, for a trial run |
 
-The checker, its tests and the protocol text were written with Claude (Anthropic). Claude agents also produced the scores and classes; see Amendments 1 to 3.
+The checker, its tests and the protocol text were written with Claude (Anthropic). Claude agents also produced the scores and classes; see Amendments 1 to 4.
 
 ## Run
 
