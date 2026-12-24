@@ -62,3 +62,15 @@ Then run refcheck.py once in default mode and once with --strict. Report raw cou
 - Main result: how many C and D works were flagged.
 - Second result: how many A works were wrongly flagged.
 - Both by reference type.
+
+### Amendment 2, 24 December 2026: who classifies the references, and a second policy scorer
+Reason: the author asked Claude to finish the classification with separate agents.
+
+- Two Claude agents each classify all 62 works alone, using the three steps above. Neither sees the other's answers, the checker's output or any discussion of which references were fake.
+- Where they differ, Claude looks at the evidence again and settles the class. Every such case is logged with its reason.
+- A third Claude agent scores the 64 V questions again without seeing the first scores. Agreement is reported as a percentage and as Cohen's kappa. Differences are settled and logged.
+- These agents are the same kind of model, so their agreement is not the same as agreement between two people. The paper says so.
+- The author checks every C and D, a sample of the A and B works, and the policy scores. The paper reports only the checks he has actually done.
+- refcheck.py runs only after the classes are settled. If OpenAlex cannot be reached, a Crossref-only run may be reported, labelled as preliminary, until the full run replaces it.
+
+This replaces "the author classifies the references by hand" in Amendment 1. No reference had been classified and the checker had not been run on refs.csv when this was committed.
