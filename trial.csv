@@ -1,0 +1,3 @@
+id,set,ref_type,first_author,year,title,doi,ground_truth
+X1,control,journal,Nissenbaum,1996,Accountability in a computerized society,10.1007/BF02639315,A
+X2,control,journal,Fakeperson,2019,A completely invented study of citation checking in imaginary universities,,D
