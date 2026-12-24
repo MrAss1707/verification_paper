@@ -29,6 +29,22 @@ Score each question twice, once for checking AI output and once for checking pla
 - For plagiarism, "check" means checking originality or similarity. V3 = 2 only if a named staff role must review the output. V4 = 2 when plagiarism is named as an offence.
 - Principle index = V1 / 2. Procedure index = (V2 + V3 + V4) / 6, reported for Must items only and for all items.
 
+### Amendment 1, 24 December 2026: who scores
+Reason: the author asked Claude to draft the scores to save time.
+
+- Claude drafts every policy score with a short reason.
+- The author opens each source, pastes the sentence behind every score above 0, confirms every 0, and changes any score he disagrees with. Changes are logged.
+- The paper reports the scores as drafted by Claude and checked by the author, with the number changed.
+- CityU was drafted just before this amendment. The other seven universities had not been scored.
+- Study 3 does not change: the author classifies the references by hand.
+
+Rules for close calls, used for all eight universities:
+- Approving or signing off AI use, with no duty to check accuracy, scores V3 = 1.
+- An offence that names fabricated references without mentioning AI scores V4 = 2, because it covers fake AI references.
+- "Expected to" counts as Should.
+- For plagiarism, V1 = 1 for a duty to acknowledge sources and 2 only if checking citations is named.
+- A document behind a login the author does not have is not scored. The row says so.
+
 ## Study 3: reference check
 Target: the 61 printed references of doi:10.1007/s42379-025-00201-x. Entry 21 runs two works together, so it is split into 21a and 21b, giving 62 works.
 
